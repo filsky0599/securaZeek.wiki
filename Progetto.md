@@ -1,7 +1,7 @@
 
 # UML graph
 
-Here you can find the UML of the project
+Here you can find the UML of the project.
 
 ## ObjModel
 ![](https://github.com/filsky0599/securaZeek/blob/main/UML/objModel.jpg)
